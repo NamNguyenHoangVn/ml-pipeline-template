@@ -4,7 +4,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4%2B-F7931E?logo=scikit-learn&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-Bộ khung (**End-to-End Machine Learning Pipeline**) chuẩn chỉnh bằng `scikit-learn`, hỗ trợ cả bài toán **Phân loại (Classification)** và **Hồi quy (Regression)**. Chỉ cần chỉnh sửa **4 dòng cấu hình** là có thể chạy trọn vẹn quy trình từ làm sạch dữ liệu, EDA, tiền xử lý, so sánh 5 thuật toán bằng K-Fold Cross-Validation, tinh chỉnh siêu tham số tự động cho đến xuất mô hình `.pkl`.
+Bộ khung (**End-to-End Machine Learning Pipeline**) chuẩn chỉnh bằng `scikit-learn`, hỗ trợ cả bài toán **Phân loại (Classification)** và **Hồi quy (Regression)**. Chỉ cần chỉnh sửa **4 dòng cấu hình** là có thể chạy trọn vẹn quy trình từ làm sạch dữ liệu, EDA, tiền xử lý, so sánh 5 thuật toán bằng K-Fold Cross-Validation, tinh chỉnh siêu tham số tự động cho đến xuất mô hình `.pkl`.Pipeline được thiết kế cho Supervised learning. 
 
 ---
 
